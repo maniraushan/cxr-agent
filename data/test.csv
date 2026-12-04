@@ -1,0 +1,101 @@
+Image Index,Finding Labels,Follow-up #,Patient ID,Patient Age,Patient Gender,View Position,OriginalImageWidth,OriginalImageHeight,OriginalImagePixelSpacing_x,OriginalImagePixelSpacing_y,Atelectasis,Consolidation,Infiltration,Pneumothorax,Edema,Emphysema,Fibrosis,Effusion,Pneumonia,Pleural_Thickening,Cardiomegaly,Nodule,Mass,Hernia,Abnormal,Target_any,path
+00011831_008.png,Emphysema|Pneumothorax,8,11831,056Y,F,PA,2992,2991,0.143,0.143,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011831_008.png
+00030140_000.png,Cardiomegaly|Effusion,0,30140,030Y,F,PA,1746,1891,0.194311,0.194311,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00030140_000.png
+00015693_007.png,Cardiomegaly|Edema,7,15693,052Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00015693_007.png
+00013205_004.png,Effusion|Mass,4,13205,041Y,F,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00013205_004.png
+00026132_029.png,Pneumothorax,29,26132,029Y,M,AP,3056,2544,0.139,0.139,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00026132_029.png
+00026860_004.png,Atelectasis|Edema|Effusion|Infiltration,4,26860,044Y,F,AP,3056,2544,0.139,0.139,1,0,1,0,1,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00026860_004.png
+00005641_001.png,Cardiomegaly,1,5641,031Y,F,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00005641_001.png
+00002278_000.png,Cardiomegaly|Effusion,0,2278,063Y,F,PA,2892,2898,0.143,0.143,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00002278_000.png
+00004251_000.png,Cardiomegaly,0,4251,048Y,F,PA,2048,2500,0.171,0.171,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00004251_000.png
+00003856_000.png,Pneumothorax,0,3856,062Y,F,AP,3056,2544,0.139,0.139,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00003856_000.png
+00026132_026.png,Effusion|Infiltration|Pneumothorax,26,26132,029Y,M,AP,3056,2544,0.139,0.139,0,0,1,1,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00026132_026.png
+00020629_007.png,Effusion|Pneumothorax,7,20629,056Y,F,PA,2992,2991,0.143,0.143,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00020629_007.png
+00017504_062.png,Edema|Emphysema|Infiltration|Pneumonia,62,17504,012Y,F,AP,2500,2048,0.168,0.168,0,0,1,0,1,1,0,0,1,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00017504_062.png
+00004402_008.png,Atelectasis|Cardiomegaly|Effusion|Fibrosis|Infiltration,8,4402,070Y,M,AP,3056,2544,0.139,0.139,1,0,1,0,0,0,1,1,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00004402_008.png
+00011831_010.png,Emphysema|Pneumothorax,10,11831,056Y,F,PA,2666,2991,0.143,0.143,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011831_010.png
+00001900_038.png,Effusion|Mass|Pleural_Thickening,38,1900,052Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,1,0,1,0,0,1,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00001900_038.png
+00011702_070.png,Cardiomegaly|Edema,70,11702,026Y,F,AP,2500,2048,0.168,0.168,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011702_070.png
+00005801_005.png,Pneumothorax,5,5801,026Y,F,PA,2048,2500,0.168,0.168,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00005801_005.png
+00020482_025.png,Infiltration|Pneumonia,25,20482,029Y,F,AP,2500,2048,0.168,0.168,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00020482_025.png
+00018644_006.png,Atelectasis|Effusion,6,18644,053Y,F,PA,2354,2817,0.143,0.143,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00018644_006.png
+00018117_001.png,Emphysema|Pneumothorax,1,18117,034Y,M,AP,2500,2048,0.168,0.168,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00018117_001.png
+00006626_005.png,Effusion|Infiltration,5,6626,029Y,F,AP,2500,2048,0.171,0.171,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00006626_005.png
+00010767_008.png,Atelectasis|Pneumothorax,8,10767,058Y,M,AP,2500,2048,0.168,0.168,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00010767_008.png
+00011831_007.png,Pneumothorax,7,11831,056Y,F,PA,2446,2565,0.143,0.143,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011831_007.png
+00011104_011.png,Effusion,11,11104,061Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011104_011.png
+00026825_006.png,Cardiomegaly|Effusion,6,26825,034Y,F,AP,3056,2544,0.139,0.139,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00026825_006.png
+00007090_004.png,Effusion|Pneumothorax,4,7090,042Y,F,PA,2048,2500,0.168,0.168,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00007090_004.png
+00014022_085.png,Edema|Pneumonia,85,14022,066Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00014022_085.png
+00017651_005.png,Effusion,5,17651,073Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00017651_005.png
+00008402_005.png,Mass|Pneumothorax,5,8402,062Y,M,PA,2500,2048,0.168,0.168,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00008402_005.png
+00013924_003.png,Pneumothorax,3,13924,059Y,F,PA,2498,2513,0.143,0.143,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00013924_003.png
+00005801_002.png,Pneumothorax,2,5801,035Y,F,PA,2544,3056,0.139,0.139,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00005801_002.png
+00005051_003.png,Pneumothorax,3,5051,060Y,F,PA,2048,2500,0.171,0.171,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00005051_003.png
+00009845_055.png,Effusion,55,9845,058Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00009845_055.png
+00012378_000.png,Cardiomegaly|Effusion,0,12378,063Y,M,PA,2990,2948,0.143,0.143,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00012378_000.png
+00002106_001.png,Pneumothorax,1,2106,030Y,M,PA,2814,2991,0.143,0.143,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00002106_001.png
+00020482_061.png,Edema|Infiltration|Pneumonia,61,20482,029Y,F,AP,2500,2048,0.168,0.168,0,0,1,0,1,0,0,0,1,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00020482_061.png
+00018629_000.png,Atelectasis|Effusion,0,18629,078Y,M,PA,2878,2991,0.143,0.143,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00018629_000.png
+00010695_013.png,Pneumothorax,13,10695,028Y,F,PA,2914,2991,0.143,0.143,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00010695_013.png
+00005759_007.png,Edema|Effusion,7,5759,063Y,F,AP,2500,2048,0.168,0.168,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00005759_007.png
+00030370_006.png,Atelectasis|Effusion|Infiltration,6,30370,081Y,M,AP,2544,3056,0.139,0.139,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00030370_006.png
+00020326_097.png,Effusion,97,20326,027Y,F,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00020326_097.png
+00001248_017.png,Effusion,17,1248,038Y,F,PA,2021,2021,0.194311,0.194311,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00001248_017.png
+00006626_006.png,Effusion,6,6626,029Y,F,PA,2048,2500,0.168,0.168,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00006626_006.png
+00008888_050.png,Effusion,50,8888,057Y,F,PA,2818,2985,0.143,0.143,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00008888_050.png
+00026994_002.png,Atelectasis|Pneumonia,2,26994,040Y,F,PA,2992,2991,0.143,0.143,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00026994_002.png
+00017541_025.png,Effusion|Infiltration,25,17541,053Y,M,AP,2500,2048,0.168,0.168,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00017541_025.png
+00003957_002.png,Effusion,2,3957,056Y,F,PA,2048,2500,0.168,0.168,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00003957_002.png
+00002003_006.png,Infiltration|Pneumothorax,6,2003,042Y,F,AP,2500,2048,0.168,0.168,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00002003_006.png
+00020326_021.png,Effusion,21,20326,027Y,F,AP,3056,2544,0.139,0.139,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00020326_021.png
+00011249_000.png,No Finding,0,11249,066Y,M,PA,2894,2936,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011249_000.png
+00028727_000.png,No Finding,0,28727,039Y,F,PA,2021,2021,0.194311,0.194311,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00028727_000.png
+00010222_008.png,No Finding,8,10222,048Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00010222_008.png
+00012834_148.png,Infiltration,148,12834,034Y,M,AP,2500,2048,0.168,0.168,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00012834_148.png
+00012161_014.png,No Finding,14,12161,062Y,M,AP,3016,2544,0.139,0.139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00012161_014.png
+00008051_014.png,No Finding,14,8051,049Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00008051_014.png
+00026524_002.png,No Finding,2,26524,041Y,F,AP,3056,2544,0.139,0.139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00026524_002.png
+00006731_002.png,No Finding,2,6731,054Y,M,AP,2500,2048,0.171,0.171,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00006731_002.png
+00023311_003.png,No Finding,3,23311,034Y,F,PA,1732,2021,0.194311,0.194311,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00023311_003.png
+00010065_000.png,No Finding,0,10065,071Y,F,PA,2048,2500,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00010065_000.png
+00029852_002.png,Nodule|Pleural_Thickening,2,29852,031Y,M,PA,2021,2021,0.194311,0.194311,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00029852_002.png
+00006281_002.png,Atelectasis,2,6281,046Y,F,AP,2500,2048,0.171,0.171,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00006281_002.png
+00028431_001.png,No Finding,1,28431,059Y,F,PA,2544,3056,0.139,0.139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00028431_001.png
+00002505_018.png,No Finding,18,2505,028Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00002505_018.png
+00030079_032.png,Consolidation,32,30079,016Y,M,AP,3056,2544,0.139,0.139,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00030079_032.png
+00021036_008.png,No Finding,8,21036,038Y,F,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00021036_008.png
+00016992_000.png,No Finding,0,16992,014Y,M,PA,2830,2777,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00016992_000.png
+00011622_007.png,Mass,7,11622,049Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011622_007.png
+00027617_001.png,No Finding,1,27617,015Y,M,PA,2418,2505,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00027617_001.png
+00015646_010.png,Infiltration|Nodule,10,15646,066Y,M,AP,2500,2048,0.168,0.168,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00015646_010.png
+00014079_000.png,No Finding,0,14079,064Y,F,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00014079_000.png
+00012834_083.png,Infiltration,83,12834,033Y,M,AP,2048,2500,0.168,0.168,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00012834_083.png
+00011375_000.png,No Finding,0,11375,037Y,F,PA,2710,2821,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00011375_000.png
+00019753_000.png,No Finding,0,19753,040Y,M,PA,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00019753_000.png
+00010910_000.png,No Finding,0,10910,050Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00010910_000.png
+00012320_004.png,Infiltration,4,12320,069Y,M,PA,2992,2991,0.143,0.143,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00012320_004.png
+00009798_019.png,No Finding,19,9798,027Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00009798_019.png
+00001657_000.png,No Finding,0,1657,034Y,M,PA,2021,2021,0.194311,0.194311,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00001657_000.png
+00029219_000.png,No Finding,0,29219,026Y,F,PA,2021,2021,0.194311,0.194311,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00029219_000.png
+00012834_105.png,Pleural_Thickening,105,12834,033Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00012834_105.png
+00004808_031.png,Edema|Infiltration,31,4808,035Y,M,AP,2500,2048,0.168,0.168,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00004808_031.png
+00019611_002.png,No Finding,2,19611,063Y,F,AP,3056,2544,0.139,0.139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00019611_002.png
+00004959_007.png,No Finding,7,4959,078Y,F,PA,2048,2500,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00004959_007.png
+00003733_001.png,No Finding,1,3733,069Y,M,PA,2500,2048,0.171,0.171,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00003733_001.png
+00017710_006.png,Consolidation,6,17710,044Y,F,AP,2500,2048,0.168,0.168,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00017710_006.png
+00009053_000.png,No Finding,0,9053,040Y,M,PA,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00009053_000.png
+00008051_016.png,No Finding,16,8051,049Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00008051_016.png
+00016122_005.png,Emphysema,5,16122,049Y,F,PA,2992,2991,0.143,0.143,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00016122_005.png
+00009531_000.png,No Finding,0,9531,089Y,M,PA,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00009531_000.png
+00004808_022.png,No Finding,22,4808,035Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00004808_022.png
+00009798_014.png,No Finding,14,9798,026Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00009798_014.png
+00002243_007.png,Atelectasis,7,2243,037Y,M,AP,2500,2048,0.168,0.168,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00002243_007.png
+00014022_091.png,No Finding,91,14022,066Y,M,AP,2500,2048,0.168,0.168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00014022_091.png
+00023128_004.png,No Finding,4,23128,027Y,F,AP,3056,2544,0.139,0.139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00023128_004.png
+00027368_005.png,No Finding,5,27368,020Y,F,AP,3056,2544,0.139,0.139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00027368_005.png
+00024461_000.png,No Finding,0,24461,054Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00024461_000.png
+00028757_000.png,Infiltration|Nodule,0,28757,068Y,M,PA,2021,2021,0.194311,0.194311,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00028757_000.png
+00015732_038.png,Infiltration,38,15732,048Y,F,AP,2500,2048,0.168,0.168,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00015732_038.png
+00002425_001.png,No Finding,1,2425,027Y,M,PA,2992,2991,0.143,0.143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00002425_001.png
+00018258_001.png,Atelectasis,1,18258,017Y,F,PA,2352,2627,0.143,0.143,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,/content/drive/MyDrive/cxr_agent/row-data/sample/images/00018258_001.png

@@ -1,0 +1,14 @@
+{
+ "n": 69,
+ "counts": {
+  "contradicted": 0,
+  "supported": 35,
+  "unsupported": 34
+ },
+ "unsupported_or_contradicted": 34,
+ "rate": 0.4927536231884058,
+ "ci95": [
+  0.378,
+  0.608
+ ]
+}

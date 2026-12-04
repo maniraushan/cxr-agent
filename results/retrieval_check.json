@@ -1,0 +1,31 @@
+{
+ "corpus": {
+  "files": 26,
+  "chunks": 74,
+  "chunk_words": 250,
+  "overlap_words": 40,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "index": "FAISS IndexFlatIP",
+  "file_title_embedded": true
+ },
+ "broad_test_35_queries": {
+  "hit_at_3": {
+   "old": "28/35",
+   "new": "32/35"
+  },
+  "top1": {
+   "old": "24/35",
+   "new": "29/35"
+  }
+ },
+ "agent_queries_12": {
+  "hit_at_3": "12/12",
+  "top1": "12/12"
+ },
+ "finding": "Generic phrases such as 'chest x-ray findings' pulled generic chunks for many queries (hub effect) and failed for pneumonia; topic-first wording plus file titles in the embeddings fixed it.",
+ "caveats": [
+  "small query sets",
+  "wording chosen on the same corpus",
+  "hit = file-name prefix only"
+ ]
+}

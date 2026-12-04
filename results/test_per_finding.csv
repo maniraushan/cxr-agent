@@ -1,0 +1,5 @@
+finding,present_calls,true_positives,escalated,false_alarms
+Cardiomegaly,5,3,3,2
+Effusion,30,25,4,5
+Pneumonia,15,8,2,7
+Pneumothorax,19,8,19,11

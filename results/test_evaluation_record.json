@@ -1,0 +1,85 @@
+{
+ "date": "2026-11-29 18:33",
+ "freeze_hash": "44921e94ea24",
+ "test_hash": "46a69defdbe2",
+ "summary": [
+  {
+   "index": "baseline (always answers)",
+   "n": 100.0,
+   "AUROC": 0.7828,
+   "accuracy_all": 0.69,
+   "sensitivity": 0.88,
+   "specificity": 0.5,
+   "coverage": 1.0,
+   "accuracy_answered": 0.69,
+   "ECE": 0.0832,
+   "escalation_precision": NaN,
+   "escalation_recall": 0.0
+  },
+  {
+   "index": "baseline + same threshold",
+   "n": 100.0,
+   "AUROC": 0.7828,
+   "accuracy_all": 0.69,
+   "sensitivity": 0.88,
+   "specificity": 0.5,
+   "coverage": 0.69,
+   "accuracy_answered": 0.7681,
+   "ECE": 0.0784,
+   "escalation_precision": 0.4839,
+   "escalation_recall": 0.4839
+  },
+  {
+   "index": "agent: full",
+   "n": 100.0,
+   "AUROC": 0.7828,
+   "accuracy_all": 0.69,
+   "sensitivity": 0.88,
+   "specificity": 0.5,
+   "coverage": 0.69,
+   "accuracy_answered": 0.7681,
+   "ECE": 0.0784,
+   "escalation_precision": 0.4839,
+   "escalation_recall": 0.4839
+  },
+  {
+   "index": "agent: no_rag",
+   "n": 100.0,
+   "AUROC": 0.7828,
+   "accuracy_all": 0.69,
+   "sensitivity": 0.88,
+   "specificity": 0.5,
+   "coverage": 0.69,
+   "accuracy_answered": 0.7681,
+   "ECE": 0.0784,
+   "escalation_precision": 0.4839,
+   "escalation_recall": 0.4839
+  },
+  {
+   "index": "agent: no_verify",
+   "n": 100.0,
+   "AUROC": 0.7828,
+   "accuracy_all": 0.69,
+   "sensitivity": 0.88,
+   "specificity": 0.5,
+   "coverage": 0.69,
+   "accuracy_answered": 0.7681,
+   "ECE": 0.0784,
+   "escalation_precision": 0.4839,
+   "escalation_recall": 0.4839
+  },
+  {
+   "index": "agent: no_uncert",
+   "n": 100.0,
+   "AUROC": 0.7828,
+   "accuracy_all": 0.69,
+   "sensitivity": 0.88,
+   "specificity": 0.5,
+   "coverage": 1.0,
+   "accuracy_answered": 0.69,
+   "ECE": 0.0784,
+   "escalation_precision": NaN,
+   "escalation_recall": 0.0
+  }
+ ]
+}

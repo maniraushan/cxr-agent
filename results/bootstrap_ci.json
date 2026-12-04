@@ -1,0 +1,60 @@
+{
+ "baseline (always answers)": {
+  "AUROC": [
+   0.677,
+   0.872
+  ],
+  "accuracy_all": [
+   0.6,
+   0.78
+  ],
+  "coverage": [
+   1.0,
+   1.0
+  ],
+  "accuracy_answered": [
+   0.6,
+   0.78
+  ]
+ },
+ "baseline + same threshold": {
+  "AUROC": [
+   0.677,
+   0.872
+  ],
+  "accuracy_all": [
+   0.6,
+   0.78
+  ],
+  "coverage": [
+   0.6,
+   0.78
+  ],
+  "accuracy_answered": [
+   0.662,
+   0.864
+  ]
+ },
+ "agent: full": {
+  "AUROC": [
+   0.677,
+   0.872
+  ],
+  "accuracy_all": [
+   0.6,
+   0.78
+  ],
+  "coverage": [
+   0.6,
+   0.78
+  ],
+  "accuracy_answered": [
+   0.662,
+   0.864
+  ]
+ },
+ "accuracy_answered(agent full) - accuracy(baseline)": [
+  0.016,
+  0.15
+ ]
+}

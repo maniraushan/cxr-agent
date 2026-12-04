@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-29 18:30",
+ "classifier": "torchxrayvision densenet121-res224-all",
+ "targets": [
+  "Pneumonia",
+  "Effusion",
+  "Pneumothorax",
+  "Cardiomegaly"
+ ],
+ "localisation": {
+  "method": "LayerCAM",
+  "layer": "norm5",
+  "box_threshold": 0.6
+ },
+ "corpus": {
+  "n_files": 26,
+  "sha256_short": "75fa7a56b965"
+ },
+ "n_chunks": 74,
+ "decision_cutoff": 0.5,
+ "temperature": 1.0483747944723063,
+ "threshold": 0.5461609893689474,
+ "min_coverage": 0.7,
+ "max_retries": 2,
+ "min_evidence_score": 0.45,
+ "use_llm": false,
+ "seed": 42,
+ "val_size": 200,
+ "test_size": 100,
+ "segmentation": "MedSAM ViT-B",
+ "confidence": "max(cal, 1-cal) of calibrated probability; no agreement terms (Phase 6.4/6.5)"
+}

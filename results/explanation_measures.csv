@@ -1,0 +1,5 @@
+,present_calls,evidence_on_topic,cites_a_source,quote_has_xray_wording,any_check_failed,mean_retries,named_finding_among_true_labels
+agent: full,69.0,1.0,1.0,1.0,0.14492753623188406,0.0,0.7045454545454546
+agent: no_rag,69.0,0.0,0.0,0.0,0.14492753623188406,0.0,0.7045454545454546
+agent: no_verify,69.0,1.0,1.0,1.0,0.0,0.0,0.7045454545454546
+agent: no_uncert,69.0,1.0,1.0,1.0,0.14492753623188406,0.0,0.7045454545454546

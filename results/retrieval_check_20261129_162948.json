@@ -1,0 +1,29 @@
+{
+ "date": "2026-11-29 16:29",
+ "corpus": {
+  "n_files": 26,
+  "sha256_short": "75fa7a56b965"
+ },
+ "n_chunks": 74,
+ "hit_at_3": "12/12",
+ "top1": "12/12",
+ "per_target": {
+  "Pneumonia": {
+   "hit_at_3": "3/3",
+   "top1": "3/3"
+  },
+  "Effusion": {
+   "hit_at_3": "3/3",
+   "top1": "3/3"
+  },
+  "Pneumothorax": {
+   "hit_at_3": "3/3",
+   "top1": "3/3"
+  },
+  "Cardiomegaly": {
+   "hit_at_3": "3/3",
+   "top1": "3/3"
+  }
+ },
+ "failed_queries": []
+}

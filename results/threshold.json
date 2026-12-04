@@ -1,0 +1,7 @@
+{
+ "threshold": 0.5461609893689474,
+ "min_coverage": 0.7,
+ "temperature": 1.0483747944723063,
+ "val_accuracy_answered": 0.7430555555555556,
+ "val_accuracy_all": 0.665
+}

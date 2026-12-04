@@ -1,0 +1,35 @@
+# ---- Not shareable / too large for GitHub ----
+# NIH ChestX-ray14 images (4.2 GB) - download from Kaggle instead
+nih_sample/
+images/
+*.zip
+# Model weights (MedSAM checkpoint is 375 MB; GitHub limit is 100 MB per file)
+models/
+*.pth
+*.pt
+*.ckpt
+# Reference corpus: StatPearls chapters are CC BY-NC-ND (no adapted copies) - rebuild with taskA notebook
+rag_corpus/
+rag_index/
+*.index
+chunks*.pkl
+# Secrets - never commit
+kaggle.json
+.env
+*token*
+# ---- Generated / local clutter ----
+__pycache__/
+.ipynb_checkpoints/
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.loa
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store

@@ -1,0 +1,17 @@
+# Python 3.10+ (tested on Google Colab). PyTorch comes preinstalled on Colab;
+# elsewhere install torch + torchvision for your CUDA/CPU first.
+torchxrayvision
+langgraph
+faiss-cpu
+sentence-transformers
+grad-cam
+segment-anything
+gdown
+gradio
+scikit-learn
+scikit-image
+scipy
+pandas
+matplotlib
+opencv-python-headless
+kaggle
